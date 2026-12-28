@@ -144,7 +144,6 @@ flowchart LR
 
 | Workflow | Trigger | Purpose |
 |----------|---------|---------|
-| `build-dependabot.yml` | Dependabot PRs | Build and validate dependency updates |
 | `bump-version.yml` | Manual dispatch | Increment project version |
 | `create-release-tagged.yml` | Tag push `merge-pr/v*` | Create GitHub release on master for tagged versions |
 | `jira-description-to-pr.yml` | PR creation | Sync JIRA ticket descriptions into PR body |
